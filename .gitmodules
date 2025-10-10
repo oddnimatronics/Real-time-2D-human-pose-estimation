@@ -1,0 +1,3 @@
+[submodule "lightweight_openpose"]
+	path = lightweight_openpose
+	url = https://github.com/Daniil-Osokin/lightweight-human-pose-estimation.pytorch.git
